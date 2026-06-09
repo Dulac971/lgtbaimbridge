@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Offre de Formations - LGT Baimbridge</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <nav>
+    <div class="nav-top">
+      <div class="nav-brand"><div class="nav-logo">LGT</div><div class="nav-name">Baimbridge</div></div>
+      <ul class="nav-links">
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="presentation.html">Le lycée ▾</a></li>
+        <li class="active"><a href="formations.html">Formations ▾</a></li>
+        <li><a href="vie-scolaire.html">Vie scolaire ▾</a></li>
+        <li><a href="actualites.html">Actualités ▾</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <div class="page-banner">
+    <h1>Notre Offre de Formation</h1>
+    <p>Une palette académique d'exception, du second cycle jusqu'au Master (Bac +5).</p>
+  </div>
+
+  <section class="formations-section">
+    <div class="section-inner">
+      <div class="tabs">
+        <button class="tab active" onclick="showTab(this,'prebac')">Filières Pré-Bac</button>
+        <button class="tab" onclick="showTab(this,'cpge')">CPGE Scientifiques</button>
+        <button class="tab" onclick="showTab(this,'ecobts')">CPGE Éco & BTS</button>
+        <button class="tab" onclick="showTab(this,'dcg')">Filières DCG / DSCG</button>
+      </div>
+
+      <div id="tab-prebac" class="formations-grid">
+        <div class="form-card">
+          <div class="form-icon">🎓</div>
+          <div class="form-card-tag">Lycée Général & Technologique</div>
+          <h3>Parcours du Baccalauréat</h3>
+          <p>Intègre les 12 spécialités du baccalauréat général, incluant les spécialités scientifiques pointues et technologiques STI2D / STMG.</p>
+        </div>
+        <div class="form-card">
+          <div class="form-icon">🧗</div>
+          <div class="form-card-tag">Sport-Études</div>
+          <h3>Section Escalade-Bloc</h3>
+          <p>Nouveau programme exclusif combinant rigueur académique et entraînement intensif de niveau national.</p>
+        </div>
+      </div>
+
+      <div id="tab-cpge" class="formations-grid" style="display:none">
+        <div class="form-card">
+          <div class="form-icon">🔢</div>
+          <div class="form-card-tag">Classes Préparatoires</div>
+          <h3>MPSI / PCSI / BCPST</h3>
+          <p>Filières d'élite préparant l'accès aux plus grandes écoles d'ingénieurs françaises (Polytechnique, ENS, Mines).</p>
+        </div>
+      </div>
+
+      <div id="tab-ecobts" class="formations-grid" style="display:none">
+        <div class="form-card">
+          <div class="form-icon">📊</div>
+          <div class="form-card-tag">Bac +2 · Professionnel</div>
+          <h3>Brevet de Technicien Supérieur</h3>
+          <ul>
+            <li>BTS SIO (Services Informatiques aux Organisations)</li>
+            <li>BTS CG (Comptabilité et Gestion)</li>
+            <li>BTS GPME (Gestion de la PME)</li>
+          </ul>
+        </div>
+      </div>
+
+      <div id="tab-dcg" class="formations-grid" style="display:none">
+        <div class="form-card">
+          <div class="form-icon">🧾</div>
+          <div class="form-card-tag">Filière Expertise Comptable</div>
+          <h3>DCG & DSCG (Grade Master)</h3>
+          <p>Le seul pôle public des Antilles-Guyane préparant aux diplômes supérieurs de comptabilité, d'audit et de finance.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="results-section">
+    <div class="section-inner">
+      <div class="section-head"><h2 style="color:#fff">Résultats Session 2025</h2></div>
+      <div class="results-grid">
+        <div class="result-card"><div class="result-pct">97,4%</div><div class="result-label">Bac Général</div></div>
+        <div class="result-card"><div class="result-pct">94,1%</div><div class="result-label">Bac Techno</div></div>
+        <div class="result-card"><div class="result-pct">89,3%</div><div class="result-label">BTS</div></div>
+        <div class="result-card"><div class="result-pct">91,0%</div><div class="result-label">DCG</div></div>
+      </div>
+    </div>
+  </section>
+
+  <script>
+    function showTab(btn, tabId) {
+      document.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
+      btn.classList.add('active');
+      ['prebac','cpge','ecobts','dcg'].forEach(id => {
+        var el = document.getElementById('tab-' + id);
+        if(el) el.style.display = id === tabId ? 'grid' : 'none';
+      });
+    }
+  </script>
+
+</body>
+</html>

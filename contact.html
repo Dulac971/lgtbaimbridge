@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact - LGT Baimbridge</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <nav>
+    <div class="nav-top">
+      <div class="nav-brand"><div class="nav-logo">LGT</div><div class="nav-name">Baimbridge</div></div>
+      <ul class="nav-links">
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="presentation.html">Le lycée ▾</a></li>
+        <li><a href="formations.html">Formations ▾</a></li>
+        <li><a href="vie-scolaire.html">Vie scolaire ▾</a></li>
+        <li><a href="actualites.html">Actualités ▾</a></li>
+        <li class="active"><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <div class="page-banner">
+    <h1>Nous Contacter</h1>
+    <p>Les secrétariats et services administratifs sont à votre écoute pour toute question.</p>
+  </div>
+
+  <main class="container">
+    <section class="contact-section">
+      <div class="section-inner">
+        <div class="contact-grid">
+          <div class="contact-info">
+            <h3>Coordonnées de l'administration</h3>
+            <div class="contact-item"><span class="ci-icon">📍</span><div><div class="ci-label">Adresse</div><div class="ci-val">Chemin de la Darse, Les Abymes, 97139 Guadeloupe</div></div></div>
+            <div class="contact-item"><span class="ci-icon">📞</span><div><div class="ci-label">Téléphone (Standard)</div><div class="ci-val">0590 93 79 99</div></div></div>
+            <div class="contact-item"><span class="ci-icon">✉️</span><div><div class="ci-label">Email Secrétariat</div><div class="ci-val">ce.9710003b@ac-guadeloupe.fr</div></div></div>
+            
+            <div class="map-placeholder" style="margin-top:1.5rem">
+              <span class="icon">🗺️</span>
+              <strong>LGT Baimbridge — Les Abymes</strong>
+              <p>Chemin de la Darse, 97139 Guadeloupe</p>
+            </div>
+          </div>
+
+          <div class="form-box">
+            <h3 style="color:var(--navy); margin-bottom:1rem">Formulaire de demande directe</h3>
+            <form action="#" method="POST" onsubmit="alert('Message envoyé avec succès !'); return false;">
+              <div class="form-group">
+                <label>Nom complet</label>
+                <input type="text" class="form-control" required placeholder="Ex: Marie-Ange J.">
+              </div>
+              <div class="form-group">
+                <label>Votre adresse e-mail</label>
+                <input type="email" class="form-control" required placeholder="Ex: nom@domaine.com">
+              </div>
+              <div class="form-group">
+                <label>Service à contacter</label>
+                <select class="form-control">
+                  <option>Secrétariat des Élèves (Inscriptions)</option>
+                  <option>Service Post-Bac (BTS / CPGE / DCG)</option>
+                  <option>Gestion / Vie Économique</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label>Votre message</label>
+                <textarea class="form-control" rows="4" required></textarea>
+              </div>
+              <button type="submit" class="btn-primary" style="width:100%; justify-content:center">Envoyer la demande →</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+</body>
+</html>
